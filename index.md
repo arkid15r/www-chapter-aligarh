@@ -9,7 +9,7 @@ meetup-group: OWASP-Aligarh-Meetup-Group
 
 ---
 
-This is the official OWASP Page for Aligarh Chapter for Open Web Application Security Project (OWASP). <br/>
+This is the official OWASP Page for Aligarh Chapter for Open Worldwide Application Security Project (OWASP). <br/>
 OWASP is a worldwide not-for-profit organisation focused on improving the security of software. With over 250 local Chapters worldwide and 45,000+ volunteers OWASP’s open community is dedicated to enabling organisations and individuals to develop and maintain applications that can be trusted. OWASP’s meet-ups, tools, standards, guidelines, documents and forums are free and open to anyone interested in improving application security. The chapter leaders are Mohd Anwar Jamal Faiz and and Dr. Samreen F.<br/><br/>
 This Chapter will motivate our group members to inculcate the best and secure software development practices in their endeavors. Identifying CVEs and being prepared is the key. We welcome students, graduates, academics and professionals.
 <br/>
@@ -24,7 +24,7 @@ Owasp Aligarh Meetup Group : https://www.meetup.com/OWASP-Aligarh-Meetup-Group/ 
 
 ## Participation
 
-The Open Web Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. <br/>
+The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. <br/>
 
 Chapters are led by local leaders in accordance with the [Chapter Policy](https://owasp.org/www-policy/). Financial contributions should only be made online using the authorized online donation button. To be a SPEAKER at ANY OWASP Chapter in the world simply review the [speaker agreement](/www-policy/speaker-agreement) and then contact the local chapter leader with details of what OWASP Project, independent research, or related software security topic you would like to present. <br/>
 

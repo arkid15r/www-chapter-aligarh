@@ -1,5 +1,5 @@
 ### Aligarh Information
-* This is the official OWASP Page for Aligarh Chapter for Open Web Application Security Project (OWASP).
+* This is the official OWASP Page for Aligarh Chapter for Open Worldwide Application Security Project (OWASP).
 Short link : https://bit.ly/2EzbnwG
 
 * [Become a Member](https://www.owasp.org/index.php/Membership)
